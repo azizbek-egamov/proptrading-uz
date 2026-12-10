@@ -98,18 +98,18 @@ export default function MobileMenu({ scrollToSection, refs }: MobileMenuProps) {
                 href={PROMO_SITE_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center justify-between rounded-2xl border border-amber-400/60 bg-gradient-to-r from-red-700 via-rose-700 to-amber-600 p-4 text-white shadow-lg shadow-red-900/30"
+                className="flex items-center justify-between rounded-2xl border border-cyan-400/40 bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 p-4 text-white shadow-lg shadow-cyan-500/15"
               >
                 <span className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400 text-gray-950">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 text-white">
                     <Gift className="h-5 w-5" />
                   </span>
                   <span>
-                    <strong className="block text-sm font-black">YANGI YIL 1+1 AKSIYA</strong>
-                    <span className="block text-xs text-amber-100">Imtihonli + Real Lite sovg‘a</span>
+                    <strong className="block text-sm font-bold text-white">YANGI YIL 1+1 AKSIYA</strong>
+                    <span className="block text-xs text-cyan-300">Imtihonli + Real Lite sovg‘a</span>
                   </span>
                 </span>
-                <ArrowRight className="h-5 w-5 text-amber-200" />
+                <ArrowRight className="h-5 w-5 text-cyan-300" />
               </a>
 
               <button

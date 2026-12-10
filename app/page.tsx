@@ -222,13 +222,13 @@ export default function PropTradingLanding() {
               href={PROMO_SITE_URL}
               target="_blank"
               rel="noreferrer"
-              className="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-amber-400/70 bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 px-4 py-2 text-xs font-extrabold text-white shadow-lg shadow-red-600/30 transition hover:-translate-y-0.5 hover:brightness-110"
+              className="hidden sm:inline-flex items-center gap-2 rounded-full border border-cyan-400/45 bg-blue-500/15 px-4 py-2 text-xs font-bold text-cyan-200 shadow-[0_0_20px_rgba(34,211,238,0.18)] backdrop-blur-md transition hover:-translate-y-0.5 hover:border-cyan-300 hover:bg-blue-500/25 hover:text-white"
             >
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-200 opacity-75"></span>
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-amber-300"></span>
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-300 opacity-75"></span>
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-400"></span>
               </span>
-              <Gift className="w-3.5 h-3.5 text-amber-200" />
+              <Gift className="w-3.5 h-3.5 text-cyan-300" />
               <span>1+1 Aksiya</span>
             </a>
             {!isMobile && (
@@ -277,29 +277,29 @@ export default function PropTradingLanding() {
                 </Button>
               </div>
 
-              {/* Festive New Year 1+1 Promo CTA Card */}
+              {/* Sleek Cyan-Blue Glass 1+1 Promo CTA Card */}
               <div className="animate-fade-in-up animate-delay-500">
                 <a
                   href={PROMO_SITE_URL}
                   target="_blank"
                   rel="noreferrer"
-                  className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-amber-400/60 bg-gradient-to-r from-red-900/90 via-rose-800/90 to-amber-700/80 p-4 shadow-2xl shadow-red-900/40 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-amber-300 hover:shadow-red-600/40 sm:max-w-lg"
+                  className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-cyan-400/35 bg-gradient-to-r from-slate-900/90 via-blue-950/85 to-slate-900/90 p-4 shadow-[0_14px_38px_-12px_rgba(34,211,238,0.28)] backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-cyan-300/70 hover:shadow-[0_18px_44px_-10px_rgba(34,211,238,0.42)] sm:max-w-lg"
                 >
                   <div className="flex items-center gap-3.5">
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-gray-950 shadow-lg transition group-hover:scale-110 group-hover:-rotate-6">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 text-white shadow-lg shadow-cyan-500/30 transition group-hover:scale-105">
                       <Gift className="h-6 w-6" />
                     </span>
                     <div className="text-left">
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-300">
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-cyan-300">
                         <Sparkles className="h-3.5 w-3.5" />
                         Yangi yil aksiyasi • 1+1 Prop
                       </span>
-                      <strong className="block text-sm font-black text-white sm:text-base">
+                      <strong className="block text-sm font-bold text-white sm:text-base">
                         1 ta Prop oling — Real Lite SOVG‘A!
                       </strong>
                     </div>
                   </div>
-                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-amber-400 px-3.5 py-2 text-xs font-black text-gray-950 shadow transition group-hover:bg-amber-300">
+                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-white px-4 py-2 text-xs font-extrabold text-slate-950 shadow transition group-hover:bg-cyan-300">
                     <span>O‘tish</span>
                     <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
                   </span>
