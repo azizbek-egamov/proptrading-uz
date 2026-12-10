@@ -6,7 +6,9 @@ import { useState, useEffect, useRef, lazy, Suspense } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import Script from "next/script"
-import { Phone, Play, ChevronDown, ArrowRight, CheckCircle, DollarSign, TrendingUp, Clock, Shield, Target } from "lucide-react"
+import { Phone, Play, ChevronDown, ArrowRight, CheckCircle, DollarSign, TrendingUp, Clock, Shield, Target, Gift, Sparkles } from "lucide-react"
+
+const PROMO_SITE_URL = process.env.NEXT_PUBLIC_PROMO_URL || "https://aksiya.xorazmforex.uz"
 import { Button } from "@/components/ui/button"
 import MobileMenu from "@/components/mobile-menu"
 import ScrollProgress from "@/components/scroll-progress"
@@ -211,11 +213,24 @@ export default function PropTradingLanding() {
             </button>
           </div>
 
-          <div className="flex items-center space-x-4">
-            <div className="hidden lg:flex items-center space-x-2 text-sm">
+          <div className="flex items-center space-x-3">
+            <div className="hidden xl:flex items-center space-x-2 text-sm">
               <Phone className="w-4 h-4 text-blue-400" />
               <span>{process.env.NEXT_PUBLIC_PHONE_NUMBER || "+998 87 460 06 00"}</span>
             </div>
+            <a
+              href={PROMO_SITE_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-amber-400/70 bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 px-4 py-2 text-xs font-extrabold text-white shadow-lg shadow-red-600/30 transition hover:-translate-y-0.5 hover:brightness-110"
+            >
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-200 opacity-75"></span>
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-amber-300"></span>
+              </span>
+              <Gift className="w-3.5 h-3.5 text-amber-200" />
+              <span>1+1 Aksiya</span>
+            </a>
             {!isMobile && (
               <>
                 <Button onClick={() => scrollToSection(pricingRef)} className="btn-gradient">
@@ -260,6 +275,35 @@ export default function PropTradingLanding() {
                 >
                   <Play className="w-5 h-5 mr-2" /> Prop hisob nima ?
                 </Button>
+              </div>
+
+              {/* Festive New Year 1+1 Promo CTA Card */}
+              <div className="animate-fade-in-up animate-delay-500">
+                <a
+                  href={PROMO_SITE_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-amber-400/60 bg-gradient-to-r from-red-900/90 via-rose-800/90 to-amber-700/80 p-4 shadow-2xl shadow-red-900/40 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-amber-300 hover:shadow-red-600/40 sm:max-w-lg"
+                >
+                  <div className="flex items-center gap-3.5">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-gray-950 shadow-lg transition group-hover:scale-110 group-hover:-rotate-6">
+                      <Gift className="h-6 w-6" />
+                    </span>
+                    <div className="text-left">
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-300">
+                        <Sparkles className="h-3.5 w-3.5" />
+                        Yangi yil aksiyasi • 1+1 Prop
+                      </span>
+                      <strong className="block text-sm font-black text-white sm:text-base">
+                        1 ta Prop oling — Real Lite SOVG‘A!
+                      </strong>
+                    </div>
+                  </div>
+                  <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-amber-400 px-3.5 py-2 text-xs font-black text-gray-950 shadow transition group-hover:bg-amber-300">
+                    <span>O‘tish</span>
+                    <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                  </span>
+                </a>
               </div>
 
               {/* Countdown Timer (Vaqtincha izohga olindi)

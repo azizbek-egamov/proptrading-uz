@@ -3,8 +3,10 @@
 import type React from "react"
 
 import { useState, useEffect } from "react"
-import { Menu, X, Phone } from "lucide-react"
+import { Menu, X, Phone, Gift, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
+
+const PROMO_SITE_URL = process.env.NEXT_PUBLIC_PROMO_URL || "https://aksiya.xorazmforex.uz"
 
 interface MobileMenuProps {
   scrollToSection: (ref: React.RefObject<HTMLElement | null>) => void
@@ -92,6 +94,24 @@ export default function MobileMenu({ scrollToSection, refs }: MobileMenuProps) {
             </div>
 
             <div className="flex flex-col space-y-6">
+              <a
+                href={PROMO_SITE_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-between rounded-2xl border border-amber-400/60 bg-gradient-to-r from-red-700 via-rose-700 to-amber-600 p-4 text-white shadow-lg shadow-red-900/30"
+              >
+                <span className="flex items-center gap-3">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400 text-gray-950">
+                    <Gift className="h-5 w-5" />
+                  </span>
+                  <span>
+                    <strong className="block text-sm font-black">YANGI YIL 1+1 AKSIYA</strong>
+                    <span className="block text-xs text-amber-100">Imtihonli + Real Lite sovg‘a</span>
+                  </span>
+                </span>
+                <ArrowRight className="h-5 w-5 text-amber-200" />
+              </a>
+
               <button
                 className="block w-full text-left py-3 text-xl font-medium border-b border-gray-800 hover:text-blue-400 transition-colors"
                 onClick={() => handleClick(refs.shartlarRef)}
