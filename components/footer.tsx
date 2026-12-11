@@ -1,4 +1,4 @@
-import { Instagram, Youtube, Bot } from "lucide-react"
+import { Instagram, Youtube, Bot, Activity, ArrowUpRight } from "lucide-react"
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -88,15 +88,27 @@ export default function Footer() {
                 </svg>
               </a>
             </div>
-            <a
-              href={process.env.NEXT_PUBLIC_TELEGRAM_AI_BOT || "https://t.me/xorazmforexadminAI_bot"}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center gap-2 rounded-xl border border-cyan-500/40 bg-gradient-to-r from-slate-900 to-cyan-950/40 px-3.5 py-2 text-xs font-bold text-cyan-300 transition-all hover:bg-cyan-900/50 hover:border-cyan-400"
-            >
-              <Bot className="w-4 h-4 text-cyan-400 animate-pulse" />
-              <span>Telegram bot</span>
-            </a>
+            <div className="mt-4 flex flex-wrap gap-2.5">
+              <a
+                href={process.env.NEXT_PUBLIC_TELEGRAM_AI_BOT || "https://t.me/xorazmforexadminAI_bot"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-cyan-500/40 bg-gradient-to-r from-slate-900 to-cyan-950/40 px-3.5 py-2 text-xs font-bold text-cyan-300 transition-all hover:bg-cyan-900/50 hover:border-cyan-400"
+              >
+                <Bot className="w-4 h-4 text-cyan-400 animate-pulse" />
+                <span>Telegram bot</span>
+              </a>
+              <a
+                href={process.env.NEXT_PUBLIC_TERMINAL_URL || "https://terminal.xorazmforex.uz"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-gray-700 bg-gray-900/80 px-3.5 py-2 text-xs font-bold text-gray-200 transition-all hover:border-cyan-400/60 hover:text-cyan-300"
+              >
+                <Activity className="w-3.5 h-3.5 text-cyan-400" />
+                <span>AI Terminal</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
           </div>
 
           {/* Services */}

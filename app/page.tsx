@@ -6,9 +6,10 @@ import { useState, useEffect, useRef, lazy, Suspense } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import Script from "next/script"
-import { Phone, Play, ChevronDown, ArrowRight, CheckCircle, DollarSign, TrendingUp, Clock, Shield, Target, Gift, Sparkles } from "lucide-react"
+import { Phone, Play, ChevronDown, ArrowRight, ArrowUpRight, Activity, CheckCircle, DollarSign, TrendingUp, Clock, Shield, Target, Gift, Sparkles } from "lucide-react"
 
 const PROMO_SITE_URL = process.env.NEXT_PUBLIC_PROMO_URL || "https://aksiya.xorazmforex.uz"
+const TERMINAL_SITE_URL = process.env.NEXT_PUBLIC_TERMINAL_URL || "https://terminal.xorazmforex.uz"
 import { Button } from "@/components/ui/button"
 import MobileMenu from "@/components/mobile-menu"
 import ScrollProgress from "@/components/scroll-progress"
@@ -482,6 +483,46 @@ export default function PropTradingLanding() {
           <PricingSection />
         </Suspense>
       </div>
+
+      {/* Secondary Ecosystem Tool: XORAZMFOREX 3.0 AI Terminal */}
+      <section className="py-10 relative">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="flex flex-col justify-between gap-6 rounded-2xl border border-blue-500/25 bg-gradient-to-r from-slate-900/90 via-blue-950/40 to-slate-900/90 p-6 backdrop-blur-md transition hover:border-cyan-400/50 md:p-8 lg:flex-row lg:items-center">
+            <div className="flex items-start gap-4">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-cyan-500/35 bg-blue-500/15 text-cyan-400">
+                <Activity className="h-6 w-6" />
+              </div>
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-bold uppercase tracking-widest text-cyan-400">
+                    Qo‘shimcha tahlil vositasi
+                  </span>
+                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[10px] font-bold text-emerald-400">
+                    WEB TERMINAL
+                  </span>
+                </div>
+                <h3 className="mt-1.5 text-xl font-bold text-white sm:text-2xl">
+                  XORAZMFOREX 3.0 — AI Treyder Terminali
+                </h3>
+                <p className="mt-1 max-w-2xl text-sm text-gray-300">
+                  Prop hisobda savdo qilishda yordam beruvchi jonli grafiklar, AI bozor xulosasi, News Hub, savdo
+                  signallari va treyder jurnali.
+                </p>
+              </div>
+            </div>
+
+            <a
+              href={TERMINAL_SITE_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-cyan-400/45 bg-blue-500/15 px-5 py-3 text-sm font-bold text-cyan-200 transition hover:border-cyan-300 hover:bg-cyan-400 hover:text-slate-950"
+            >
+              <span>Terminalni ochish</span>
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+          </div>
+        </div>
+      </section>
 
       {/* Consistency Guide Section removed */}
 
