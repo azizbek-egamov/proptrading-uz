@@ -3,10 +3,11 @@
 import type React from "react"
 
 import { useState, useEffect } from "react"
-import { Menu, X, Phone, Gift, ArrowRight } from "lucide-react"
+import { Menu, X, Phone, Gift, ArrowRight, Activity, ArrowUpRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const PROMO_SITE_URL = process.env.NEXT_PUBLIC_PROMO_URL || "https://aksiya.xorazmforex.uz"
+const TERMINAL_SITE_URL = process.env.NEXT_PUBLIC_TERMINAL_URL || "https://terminal.xorazmforex.uz"
 
 interface MobileMenuProps {
   scrollToSection: (ref: React.RefObject<HTMLElement | null>) => void
@@ -142,6 +143,21 @@ export default function MobileMenu({ scrollToSection, refs }: MobileMenuProps) {
               >
                 Aloqa
               </button>
+              <a
+                href={TERMINAL_SITE_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-between rounded-xl border border-cyan-500/30 bg-blue-500/10 px-4 py-3 text-base font-semibold text-cyan-200 transition hover:border-cyan-400 hover:bg-blue-500/20 hover:text-white"
+              >
+                <span className="flex items-center gap-2.5">
+                  <Activity className="h-5 w-5 text-cyan-400" />
+                  <span>AI Treyder Terminali</span>
+                  <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
+                    WEB
+                  </span>
+                </span>
+                <ArrowUpRight className="h-4 w-4 text-cyan-300" />
+              </a>
 
               <div className="pt-6 flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-blue-400" />

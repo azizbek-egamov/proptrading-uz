@@ -212,6 +212,16 @@ export default function PropTradingLanding() {
               Aloqa
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
             </button>
+            <a
+              href={TERMINAL_SITE_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-cyan-500/35 bg-blue-500/10 px-3 py-1 text-sm font-semibold text-cyan-200 transition hover:border-cyan-400 hover:bg-blue-500/20 hover:text-white"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              <span>AI Terminal</span>
+              <ArrowUpRight className="h-3.5 w-3.5 opacity-80" />
+            </a>
           </div>
 
           <div className="flex items-center space-x-3">
@@ -485,41 +495,82 @@ export default function PropTradingLanding() {
       </div>
 
       {/* Secondary Ecosystem Tool: XORAZMFOREX 3.0 AI Terminal */}
-      <section className="py-10 relative">
+      <section id="terminal" className="relative py-14 md:py-20">
         <div className="container mx-auto px-4 md:px-8">
-          <div className="flex flex-col justify-between gap-6 rounded-2xl border border-blue-500/25 bg-gradient-to-r from-slate-900/90 via-blue-950/40 to-slate-900/90 p-6 backdrop-blur-md transition hover:border-cyan-400/50 md:p-8 lg:flex-row lg:items-center">
-            <div className="flex items-start gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-cyan-500/35 bg-blue-500/15 text-cyan-400">
-                <Activity className="h-6 w-6" />
-              </div>
+          <div className="relative overflow-hidden rounded-3xl border border-cyan-400/35 bg-gradient-to-br from-slate-900/95 via-blue-950/70 to-slate-900/95 p-6 shadow-[0_24px_64px_-24px_rgba(34,211,238,0.28)] backdrop-blur-xl md:p-10">
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
+            <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-cyan-500/10 blur-3xl" />
+
+            <div className="grid gap-8 lg:grid-cols-[1.05fr_1fr] lg:items-center">
               <div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-cyan-400">
-                    Qo‘shimcha tahlil vositasi
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/30 bg-cyan-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-cyan-300">
+                    <Activity className="h-3.5 w-3.5" />
+                    Xorazm Forex Ekotizimi
                   </span>
-                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[10px] font-bold text-emerald-400">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold text-emerald-300">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                     WEB TERMINAL
                   </span>
                 </div>
-                <h3 className="mt-1.5 text-xl font-bold text-white sm:text-2xl">
-                  XORAZMFOREX 3.0 — AI Treyder Terminali
-                </h3>
-                <p className="mt-1 max-w-2xl text-sm text-gray-300">
-                  Prop hisobda savdo qilishda yordam beruvchi jonli grafiklar, AI bozor xulosasi, News Hub, savdo
-                  signallari va treyder jurnali.
+
+                <h2 className="mt-4 text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">
+                  XORAZMFOREX 3.0 — <span className="text-cyan-300">AI Treyder Terminali</span>
+                </h2>
+
+                <p className="mt-3 max-w-xl text-sm leading-7 text-gray-300 sm:text-base">
+                  Prop hisobda intizomli savdo qilishda yordam beruvchi jonli grafiklar, AI bozor xulosasi, News Hub,
+                  savdo signallari va treyder jurnali — hammasi bitta platformada.
                 </p>
+
+                <div className="mt-6 flex flex-wrap items-center gap-3">
+                  <a
+                    href={TERMINAL_SITE_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-400 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-lg shadow-cyan-500/25 transition hover:-translate-y-0.5 hover:from-blue-400 hover:to-cyan-300"
+                  >
+                    <span>Terminalni ochish</span>
+                    <ArrowUpRight className="h-4 w-4" />
+                  </a>
+                  <span className="text-xs font-medium text-slate-400">
+                    terminal.xorazmforex.uz
+                  </span>
+                </div>
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                {[
+                  {
+                    title: "Jonli Kotirovkalar & Grafik",
+                    desc: "Real vaqt bozor narxlari, texnik grafiklar va sessiyalar jadvali.",
+                  },
+                  {
+                    title: "AI Bozor Xulosasi",
+                    desc: "Kunlik AI tahlil va treyder uchun tezkor AI yordamchi.",
+                  },
+                  {
+                    title: "News Hub & Makro",
+                    desc: "Muhim yangiliklar, FRED, Binance va makroiqtisodiy taqvim.",
+                  },
+                  {
+                    title: "Signallar, EA & Jurnal",
+                    desc: "Savdo signallari, EA robotlar va shaxsiy treyder jurnali.",
+                  },
+                ].map((item) => (
+                  <div
+                    key={item.title}
+                    className="rounded-2xl border border-blue-500/20 bg-slate-950/60 p-4 transition hover:border-cyan-400/40 hover:bg-slate-900/80"
+                  >
+                    <div className="flex items-center gap-2">
+                      <span className="h-2 w-2 rounded-full bg-cyan-400" />
+                      <h3 className="text-sm font-bold text-white">{item.title}</h3>
+                    </div>
+                    <p className="mt-1.5 text-xs leading-5 text-gray-400">{item.desc}</p>
+                  </div>
+                ))}
               </div>
             </div>
-
-            <a
-              href={TERMINAL_SITE_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-cyan-400/45 bg-blue-500/15 px-5 py-3 text-sm font-bold text-cyan-200 transition hover:border-cyan-300 hover:bg-cyan-400 hover:text-slate-950"
-            >
-              <span>Terminalni ochish</span>
-              <ArrowUpRight className="h-4 w-4" />
-            </a>
           </div>
         </div>
       </section>
